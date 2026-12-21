@@ -1,0 +1,28 @@
+:root {
+    --riyu-icon-size: 64px;
+    --riyu-icon-opacity: .85;
+    --riyu-icon-edge: .62;
+    --riyu-icon-react: .35;
+    --riyu-icon-radius: 24;
+    --riyu-icon-gap: 16px;
+    --riyu-icon-lift: 4px;
+    --riyu-icon-light: #d3e7e3;
+    --riyu-icon-soft: #82b8b4;
+    --riyu-icon-mid: #397e80;
+}
+
+.riyu-crystal-icon .crystal-material {
+    fill-opacity: var(--riyu-icon-opacity);
+    stroke-opacity: var(--riyu-icon-edge);
+}
+
+.riyu-crystal-icon .crystal-shine {
+    opacity: 0;
+    transition: opacity .16s ease;
+}
+
+.riyu-crystal-icon.is-lit .crystal-shine {
+    opacity: var(--riyu-icon-react);
+}
+
+@media (prefers-reduced-motion:reduce) { .riyu-crystal-icon .crystal-shine { display:none; } }

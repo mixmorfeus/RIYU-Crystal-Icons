@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 64 64" aria-hidden="true">
+<path d="M9 27a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z M13 27a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z M17 27a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z M21 27a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z M32 17L35 24L43 27L35 30L32 37L29 30L21 27L29 24Z M19 48L29 52L24 61L17 56L10 58Z M45 48L35 52L40 61L47 56L54 58Z" fill="#82b8b4" fill-rule="evenodd"
+stroke="#d3e7e3" stroke-width="1.25"
+stroke-linejoin="round"/>
+</svg>

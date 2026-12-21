@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RIYU Crystal Icons</title>
+<link rel="stylesheet" href="./engine/icon-system.css">
+<link rel="stylesheet" href="./studio/app.css">
+</head>
+<body>
+<header>
+    <div>
+        <small>RIYU SOFTWARE LAB</small>
+        <h1>Crystal Icons</h1>
+        <p>Reactive vector material library</p>
+    </div>
+    <div class="actions">
+        <a href="./downloads/RIYU-Crystal-Library.zip" download>Download ZIP</a>
+        <button id="reset">Reset</button>
+    </div>
+</header>
+
+<main id="workspace">
+    <aside>
+        <h2>Crystal material</h2>
+        <label for="palette">Palette</label>
+        <select id="palette">
+            <option value="glauco">Glauco</option>
+            <option value="gold">Gold</option>
+            <option value="indigo">Indigo</option>
+            <option value="silver">Silver</option>
+            <option value="violet">Violet</option>
+        </select>
+        <div id="controls"></div>
+        <label class="toggle">
+            <input id="reactive" type="checkbox" checked>
+            Reactive lighting
+        </label>
+        <hr>
+        <h2>Selected icon</h2>
+        <div id="preview"></div>
+        <p id="selected-name">Select an icon</p>
+        <a id="download" hidden download>Download original SVG</a>
+    <button id="styled" disabled>Download styled SVG</button>
+    </aside>
+
+    <section class="catalog">
+        <div class="toolbar">
+            <input aria-label="Search icons" id="search" type="search"
+                   placeholder="Search icons…">
+            <span id="count"></span>
+        </div>
+        <div id="library"></div>
+        <p id="status" role="status"></p>
+    </section>
+</main>
+<footer>RIYU SOFTWARE LAB · Crystal Icons 1.0 · <a href="./examples/">Integration example</a></footer>
+
+<script type="module" src="./studio/app.js"></script>
+</body>
+</html>
